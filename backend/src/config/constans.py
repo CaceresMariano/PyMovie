@@ -1,0 +1,2 @@
+VIEW = "✅"
+NOT_VIEW = "❌"
